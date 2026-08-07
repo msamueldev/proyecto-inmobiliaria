@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LuxeHome - Contacta con nosotros. Solicita información sobre nuestras propiedades exclusivas."
+    />
+    <title>Contacto | LuxeHome</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- HEADER -->
+    <header class="main-header scrolled" role="banner">
+      <a
+        href="index.html"
+        class="header-logo"
+        aria-label="LuxeHome - Ir al inicio"
+        >LUXE<span>HOME</span></a
+      >
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Propiedades</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <button
+        class="hamburger"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <div class="mobile-menu" aria-hidden="true">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Propiedades</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero secundario -->
+      <section class="page-hero" aria-label="Hero contacto">
+        <!-- REEMPLAZAR: Foto de oficina de atención al cliente, 1920x600 -->
+        <img
+          src="https://placehold.co/1920x600/0A2E3F/D4E9D6?text=Contacto+LuxeHome"
+          alt="Oficina de atención al cliente de LuxeHome"
+          class="page-hero-bg"
+          loading="eager"
+        />
+        <div class="page-hero-overlay" aria-hidden="true"></div>
+        <div class="page-hero-content">
+          <h1>Contacto</h1>
+        </div>
+      </section>
+
+      <section class="contact-page">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- Formulario -->
+            <div class="contact-form reveal reveal-fade-up">
+              <h2 style="margin-bottom: 2rem">Solicita información</h2>
+              <form novalidate>
+                <div class="form-group">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    placeholder=" "
+                  />
+                  <label for="name">Nombre completo *</label>
+                </div>
+                <div class="form-group">
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder=" "
+                  />
+                  <label for="email">Email *</label>
+                </div>
+                <div class="form-group">
+                  <input type="tel" id="phone" name="phone" placeholder=" " />
+                  <label for="phone">Teléfono</label>
+                </div>
+                <div class="form-group">
+                  <select id="subject" name="subject" required>
+                    <option value="" disabled selected></option>
+                    <option value="consulta">Consulta general</option>
+                    <option value="visita">Solicitar visita</option>
+                    <option value="info">Información de propiedad</option>
+                    <option value="otros">Otros</option>
+                  </select>
+                  <label for="subject">Asunto *</label>
+                </div>
+                <div class="form-group">
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder=" "
+                  ></textarea>
+                  <label for="message">Mensaje</label>
+                </div>
+                <div class="form-checkbox">
+                  <input type="checkbox" id="privacy" name="privacy" required />
+                  <label for="privacy"
+                    >He leído y acepto la
+                    <a href="#" style="color: var(--color-accent)"
+                      >política de privacidad</a
+                    >
+                    *</label
+                  >
+                </div>
+                <button type="submit" class="btn-submit">Enviar mensaje</button>
+              </form>
+            </div>
+
+            <!-- Info de contacto lateral -->
+            <div class="contact-info reveal reveal-fade-right">
+              <div class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">📍</div>
+                <div>
+                  <h3>Dirección</h3>
+                  <p>C/ Serrano 123, 28001 Madrid</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">📞</div>
+                <div>
+                  <h3>Teléfono</h3>
+                  <p>+34 912 345 678</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">✉️</div>
+                <div>
+                  <h3>Email</h3>
+                  <p>info@luxehome.com</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">🕐</div>
+                <div>
+                  <h3>Horario</h3>
+                  <p>L-V: 10:00 – 19:00<br />S: 10:00 – 14:00</p>
+                </div>
+              </div>
+              <!-- Mapa placeholder -->
+              <div class="contact-map" aria-label="Mapa de ubicación">
+                📍 Google Maps – C/ Serrano 123, Madrid
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>LuxeHome</h3>
+            <p>C/ Serrano 123, 28001 Madrid</p>
+            <p>📞 +34 912 345 678</p>
+            <p>✉️ info@luxehome.com</p>
+          </div>
+          <div class="footer-col">
+            <h3>Enlaces</h3>
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="propiedades.html">Propiedades</a></li>
+              <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+              <li><a href="#">Aviso Legal</a></li>
+              <li><a href="#">Política de Privacidad</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Síguenos</h3>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook">f</a>
+              <a href="#" class="social-link" aria-label="Instagram">ig</a>
+              <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+              <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 LuxeHome. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

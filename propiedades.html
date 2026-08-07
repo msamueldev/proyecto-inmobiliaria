@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LuxeHome - Listado de propiedades exclusivas. Chalets, áticos, adosados y parcelas de lujo."
+    />
+    <title>Propiedades | LuxeHome</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- HEADER -->
+    <header class="main-header scrolled" role="banner">
+      <a
+        href="index.html"
+        class="header-logo"
+        aria-label="LuxeHome - Ir al inicio"
+        >LUXE<span>HOME</span></a
+      >
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Propiedades</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <button
+        class="hamburger"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <div class="mobile-menu" aria-hidden="true">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Propiedades</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero secundario -->
+      <section class="page-hero" aria-label="Hero propiedades">
+        <!-- REEMPLAZAR: Foto de interior de lujo, 1920x600 -->
+        <img
+          src="https://placehold.co/1920x600/1A4A5A/D4E9D6?text=Interior+Lujo"
+          alt="Interior de propiedad de lujo con amplios ventanales"
+          class="page-hero-bg"
+          loading="eager"
+        />
+        <div class="page-hero-overlay" aria-hidden="true"></div>
+        <div class="page-hero-content">
+          <h1>Propiedades</h1>
+        </div>
+      </section>
+
+      <!-- Contenido -->
+      <section class="properties-page">
+        <div class="container">
+          <!-- Barra de búsqueda -->
+          <div
+            class="search-bar"
+            role="search"
+            aria-label="Búsqueda de propiedades"
+          >
+            <form class="search-bar-form" onsubmit="return false;">
+              <div class="search-field">
+                <label for="search-location">Ubicación</label>
+                <input
+                  type="text"
+                  id="search-location"
+                  placeholder="Ej: La Moraleja, Madrid"
+                />
+              </div>
+              <div class="search-field">
+                <label for="search-price">Precio máximo</label>
+                <select id="search-price">
+                  <option value="">Cualquier precio</option>
+                  <option value="300000">Hasta 300.000 €</option>
+                  <option value="500000">Hasta 500.000 €</option>
+                  <option value="750000">Hasta 750.000 €</option>
+                  <option value="1000000">Hasta 1.000.000 €</option>
+                  <option value="2000000">Hasta 2.000.000 €</option>
+                  <option value="5000000">Más de 2.000.000 €</option>
+                </select>
+              </div>
+              <div class="search-field">
+                <label for="search-meters">Metros mínimos</label>
+                <input
+                  type="number"
+                  id="search-meters"
+                  placeholder="Ej: 100"
+                  min="0"
+                />
+              </div>
+              <div class="search-field">
+                <label for="search-rooms">Habitaciones</label>
+                <select id="search-rooms">
+                  <option value="">Cualquiera</option>
+                  <option value="1">1+</option>
+                  <option value="2">2+</option>
+                  <option value="3">3+</option>
+                  <option value="4">4+</option>
+                  <option value="5">5+</option>
+                  <option value="6">6+</option>
+                </select>
+              </div>
+              <button type="submit" class="btn-search">Buscar</button>
+            </form>
+            <button class="advanced-search-toggle" aria-expanded="false">
+              + Búsqueda avanzada
+            </button>
+            <div class="advanced-search">
+              <div class="search-field">
+                <label for="search-type">Tipo de propiedad</label>
+                <select id="search-type">
+                  <option value="">Todos</option>
+                  <option value="chalet">Chalet</option>
+                  <option value="adosado">Adosado</option>
+                  <option value="atico">Ático</option>
+                  <option value="parcela">Parcela</option>
+                </select>
+              </div>
+              <div class="search-field">
+                <label for="search-baths">Baños</label>
+                <select id="search-baths">
+                  <option value="">Cualquiera</option>
+                  <option value="1">1+</option>
+                  <option value="2">2+</option>
+                  <option value="3">3+</option>
+                  <option value="4">4+</option>
+                </select>
+              </div>
+              <div class="search-field">
+                <label for="search-extras">Extras</label>
+                <select id="search-extras">
+                  <option value="">Todos</option>
+                  <option value="piscina">Con piscina</option>
+                  <option value="jardin">Con jardín</option>
+                  <option value="garaje">Con garaje</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabs de filtro -->
+          <div
+            class="filter-tabs"
+            role="tablist"
+            aria-label="Filtrar por tipo de propiedad"
+          >
+            <button
+              class="filter-tab active"
+              data-filter="todos"
+              role="tab"
+              aria-selected="true"
+            >
+              Todos
+            </button>
+            <button
+              class="filter-tab"
+              data-filter="chalet"
+              role="tab"
+              aria-selected="false"
+            >
+              Chalets
+            </button>
+            <button
+              class="filter-tab"
+              data-filter="adosado"
+              role="tab"
+              aria-selected="false"
+            >
+              Adosados
+            </button>
+            <button
+              class="filter-tab"
+              data-filter="atico"
+              role="tab"
+              aria-selected="false"
+            >
+              Áticos
+            </button>
+            <button
+              class="filter-tab"
+              data-filter="parcela"
+              role="tab"
+              aria-selected="false"
+            >
+              Parcelas
+            </button>
+          </div>
+
+          <!-- Grid de propiedades -->
+          <div class="properties-grid">
+            <!-- Propiedad 1 -->
+            <article class="property-card" data-category="chalet">
+              <div class="property-card-image">
+                <!-- REEMPLAZAR: Foto de chalet con jardín, 600x400 -->
+                <img
+                  src="https://placehold.co/600x400/1A4A5A/white?text=Chalet+1"
+                  alt="Chalet independiente con jardín y piscina"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Chalet</span>
+                <span class="tag status">Obra nueva</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">875.000 €</p>
+                <p class="property-location">La Moraleja, Madrid</p>
+                <div class="property-details">
+                  <span>📐 320 m²</span>
+                  <span>🛏 4 hab</span>
+                  <span>🛁 3 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 2 -->
+            <article class="property-card" data-category="atico">
+              <div class="property-card-image">
+                <!-- REEMPLAZAR: Foto de ático con terraza, 600x400 -->
+                <img
+                  src="https://placehold.co/600x400/2D6A4F/white?text=Atico+1"
+                  alt="Ático dúplex con terraza de 80m²"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Ático</span>
+                <span class="tag status">Entrega inmediata</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">1.250.000 €</p>
+                <p class="property-location">Salamanca, Madrid</p>
+                <div class="property-details">
+                  <span>📐 210 m²</span>
+                  <span>🛏 3 hab</span>
+                  <span>🛁 2 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 3 -->
+            <article class="property-card" data-category="adosado">
+              <div class="property-card-image">
+                <!-- REEMPLAZAR: Foto de adosado esquinero, 600x400 -->
+                <img
+                  src="https://placehold.co/600x400/0A2E3F/D4E9D6?text=Adosado+1"
+                  alt="Adosado esquinero con parcela privada"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Adosado</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">620.000 €</p>
+                <p class="property-location">Pozuelo, Madrid</p>
+                <div class="property-details">
+                  <span>📐 280 m²</span>
+                  <span>🛏 5 hab</span>
+                  <span>🛁 4 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 4 -->
+            <article class="property-card" data-category="chalet">
+              <div class="property-card-image">
+                <img
+                  src="https://placehold.co/600x400/1A4A5A/white?text=Chalet+2"
+                  alt="Chalet de diseño minimalista"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Chalet</span>
+                <span class="tag status">Obra nueva</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">1.100.000 €</p>
+                <p class="property-location">Boadilla del Monte, Madrid</p>
+                <div class="property-details">
+                  <span>📐 450 m²</span>
+                  <span>🛏 5 hab</span>
+                  <span>🛁 4 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 5 -->
+            <article class="property-card" data-category="atico">
+              <div class="property-card-image">
+                <img
+                  src="https://placehold.co/600x400/2D6A4F/white?text=Atico+2"
+                  alt="Ático con vistas a la ciudad"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Ático</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">980.000 €</p>
+                <p class="property-location">Chamberí, Madrid</p>
+                <div class="property-details">
+                  <span>📐 185 m²</span>
+                  <span>🛏 3 hab</span>
+                  <span>🛁 2 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 6 -->
+            <article class="property-card" data-category="adosado">
+              <div class="property-card-image">
+                <img
+                  src="https://placehold.co/600x400/0A2E3F/D4E9D6?text=Adosado+2"
+                  alt="Adosado en urbanización cerrada"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Adosado</span>
+                <span class="tag status">Entrega inmediata</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">540.000 €</p>
+                <p class="property-location">Majadahonda, Madrid</p>
+                <div class="property-details">
+                  <span>📐 240 m²</span>
+                  <span>🛏 4 hab</span>
+                  <span>🛁 3 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 7 -->
+            <article class="property-card" data-category="parcela">
+              <div class="property-card-image">
+                <img
+                  src="https://placehold.co/600x400/1A4A5A/D4E9D6?text=Parcela+1"
+                  alt="Parcela edificable con vistas"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Parcela</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">350.000 €</p>
+                <p class="property-location">Las Rozas, Madrid</p>
+                <div class="property-details">
+                  <span>📐 800 m²</span>
+                  <span>🏗️ Edificable</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 8 -->
+            <article class="property-card" data-category="chalet">
+              <div class="property-card-image">
+                <img
+                  src="https://placehold.co/600x400/0A2E3F/white?text=Chalet+3"
+                  alt="Chalet de lujo con piscina infinity"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Chalet</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">2.400.000 €</p>
+                <p class="property-location">La Finca, Pozuelo</p>
+                <div class="property-details">
+                  <span>📐 680 m²</span>
+                  <span>🛏 6 hab</span>
+                  <span>🛁 5 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+            <!-- Propiedad 9 -->
+            <article class="property-card" data-category="atico">
+              <div class="property-card-image">
+                <img
+                  src="https://placehold.co/600x400/2D6A4F/white?text=Atico+3"
+                  alt="Ático de lujo en el centro"
+                  loading="lazy"
+                />
+                <div class="overlay" aria-hidden="true">
+                  <span>Ver propiedad</span>
+                </div>
+                <span class="tag">Ático</span>
+                <span class="tag status">Obra nueva</span>
+              </div>
+              <div class="property-card-info">
+                <p class="property-price">1.800.000 €</p>
+                <p class="property-location">Retiro, Madrid</p>
+                <div class="property-details">
+                  <span>📐 260 m²</span>
+                  <span>🛏 4 hab</span>
+                  <span>🛁 3 baños</span>
+                </div>
+                <a
+                  href="propiedad-detalle.html"
+                  style="
+                    display: inline-block;
+                    margin-top: 0.8rem;
+                    color: var(--color-accent);
+                    font-weight: 500;
+                  "
+                  >Ver detalle →</a
+                >
+              </div>
+            </article>
+          </div>
+
+          <!-- Mapa placeholder -->
+          <div
+            class="map-placeholder"
+            aria-label="Mapa de ubicación de propiedades"
+          >
+            📍 Google Maps – Ubicación de propiedades
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>LuxeHome</h3>
+            <p>C/ Serrano 123, 28001 Madrid</p>
+            <p>📞 +34 912 345 678</p>
+            <p>✉️ info@luxehome.com</p>
+          </div>
+          <div class="footer-col">
+            <h3>Enlaces</h3>
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="propiedades.html">Propiedades</a></li>
+              <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+              <li><a href="#">Aviso Legal</a></li>
+              <li><a href="#">Política de Privacidad</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Síguenos</h3>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook">f</a>
+              <a href="#" class="social-link" aria-label="Instagram">ig</a>
+              <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+              <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 LuxeHome. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

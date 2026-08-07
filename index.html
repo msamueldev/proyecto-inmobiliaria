@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LuxeHome - Inmobiliaria de lujo. Encuentra propiedades exclusivas diseñadas para vivir con estilo, confort y sostenibilidad."
+    />
+    <title>LuxeHome | Inmobiliaria de Lujo</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- ============================================================
+       HEADER Y NAVEGACIÓN
+       ============================================================ -->
+    <header class="main-header" role="banner">
+      <a
+        href="index.html"
+        class="header-logo"
+        aria-label="LuxeHome - Ir al inicio"
+        >LUXE<span>HOME</span></a
+      >
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Propiedades</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <button
+        class="hamburger"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <!-- Menú móvil -->
+      <div class="mobile-menu" aria-hidden="true">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Propiedades</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ============================================================
+         HERO SECTION
+         ============================================================ -->
+      <section class="hero" aria-label="Hero principal">
+        <!-- REEMPLAZAR: Foto de fachada principal de chalet de lujo, 1920x1080 -->
+        <img
+          src="https://placehold.co/1920x1080/0A2E3F/D4E9D6?text=Luxury+Home+Exterior"
+          alt="Fachada exterior de propiedad de lujo moderna con jardín"
+          class="hero-bg"
+          loading="eager"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Encuentra el hogar donde empieza tu historia
+          </h1>
+          <p class="hero-subtitle">
+            Propiedades exclusivas diseñadas para vivir con estilo, confort y
+            sostenibilidad.
+          </p>
+          <a href="propiedades.html" class="btn btn-primary">Ver propiedades</a>
+        </div>
+      </section>
+
+      <!-- ============================================================
+         SECCIÓN VIVIR CON ESTILO
+         ============================================================ -->
+      <section class="features-section" aria-labelledby="features-title">
+        <div class="container">
+          <h2 class="section-title" id="features-title">Vivir con estilo</h2>
+          <div class="features-grid">
+            <!-- Tarjeta 1 -->
+            <article class="feature-card reveal reveal-fade-up" tabindex="0">
+              <div class="feature-icon" aria-hidden="true">A</div>
+              <h3>Arquitectura singular</h3>
+              <p>
+                Cada propiedad está diseñada por arquitectos de renombre,
+                combinando líneas contemporáneas con materiales nobles que
+                perduran en el tiempo.
+              </p>
+            </article>
+            <!-- Tarjeta 2 -->
+            <article class="feature-card reveal reveal-fade-up" tabindex="0">
+              <div class="feature-icon" aria-hidden="true">E</div>
+              <h3>Eficiencia energética</h3>
+              <p>
+                Viviendas con certificación energética A, equipadas con sistemas
+                de aerotermia, placas solares y aislamiento térmico de última
+                generación.
+              </p>
+            </article>
+            <!-- Tarjeta 3 -->
+            <article class="feature-card reveal reveal-fade-up" tabindex="0">
+              <div class="feature-icon" aria-hidden="true">U</div>
+              <h3>Ubicaciones privilegiadas</h3>
+              <p>
+                Seleccionamos entornos únicos cerca de la naturaleza, con
+                excelentes conexiones y todos los servicios al alcance.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+         PROPIEDADES DESTACADAS (CARRUSEL)
+         ============================================================ -->
+      <section class="featured-section" aria-labelledby="featured-title">
+        <div class="container">
+          <h2 class="section-title" id="featured-title">
+            Propiedades destacadas
+          </h2>
+          <div
+            class="carousel"
+            aria-label="Carrusel de propiedades destacadas"
+            role="region"
+          >
+            <div class="carousel-track">
+              <!-- Slide 1 -->
+              <article
+                class="carousel-slide property-card"
+                data-category="chalet"
+              >
+                <div class="property-card-image">
+                  <!-- REEMPLAZAR: Foto de chalet moderno, 600x400 -->
+                  <img
+                    src="https://placehold.co/600x400/1A4A5A/white?text=Propiedad+1"
+                    alt="Chalet moderno con piscina"
+                    loading="lazy"
+                  />
+                  <div class="overlay" aria-hidden="true">
+                    <span>Ver propiedad</span>
+                  </div>
+                  <span class="tag">Chalet</span>
+                </div>
+                <div class="property-card-info">
+                  <p class="property-price">875.000 €</p>
+                  <p class="property-location">La Moraleja, Madrid</p>
+                  <div class="property-details">
+                    <span>📐 320 m²</span>
+                    <span>🛏 4 hab</span>
+                    <span>🛁 3 baños</span>
+                  </div>
+                  <a
+                    href="propiedad-detalle.html"
+                    class="btn btn-secondary"
+                    style="
+                      margin-top: 1rem;
+                      display: inline-block;
+                      padding: 0.5rem 1.5rem;
+                      font-size: 0.9rem;
+                    "
+                    >Ver detalle</a
+                  >
+                </div>
+              </article>
+              <!-- Slide 2 -->
+              <article
+                class="carousel-slide property-card"
+                data-category="atico"
+              >
+                <div class="property-card-image">
+                  <!-- REEMPLAZAR: Foto de ático dúplex con terraza, 600x400 -->
+                  <img
+                    src="https://placehold.co/600x400/2D6A4F/white?text=Propiedad+2"
+                    alt="Ático dúplex con terraza panorámica"
+                    loading="lazy"
+                  />
+                  <div class="overlay" aria-hidden="true">
+                    <span>Ver propiedad</span>
+                  </div>
+                  <span class="tag">Ático</span>
+                </div>
+                <div class="property-card-info">
+                  <p class="property-price">1.250.000 €</p>
+                  <p class="property-location">Salamanca, Madrid</p>
+                  <div class="property-details">
+                    <span>📐 210 m²</span>
+                    <span>🛏 3 hab</span>
+                    <span>🛁 2 baños</span>
+                  </div>
+                  <a
+                    href="propiedad-detalle.html"
+                    class="btn btn-secondary"
+                    style="
+                      margin-top: 1rem;
+                      display: inline-block;
+                      padding: 0.5rem 1.5rem;
+                      font-size: 0.9rem;
+                    "
+                    >Ver detalle</a
+                  >
+                </div>
+              </article>
+              <!-- Slide 3 -->
+              <article
+                class="carousel-slide property-card"
+                data-category="adosado"
+              >
+                <div class="property-card-image">
+                  <!-- REEMPLAZAR: Foto de adosado de lujo, 600x400 -->
+                  <img
+                    src="https://placehold.co/600x400/0A2E3F/D4E9D6?text=Propiedad+3"
+                    alt="Adosado de lujo con jardín privado"
+                    loading="lazy"
+                  />
+                  <div class="overlay" aria-hidden="true">
+                    <span>Ver propiedad</span>
+                  </div>
+                  <span class="tag">Adosado</span>
+                </div>
+                <div class="property-card-info">
+                  <p class="property-price">620.000 €</p>
+                  <p class="property-location">Pozuelo, Madrid</p>
+                  <div class="property-details">
+                    <span>📐 280 m²</span>
+                    <span>🛏 5 hab</span>
+                    <span>🛁 4 baños</span>
+                  </div>
+                  <a
+                    href="propiedad-detalle.html"
+                    class="btn btn-secondary"
+                    style="
+                      margin-top: 1rem;
+                      display: inline-block;
+                      padding: 0.5rem 1.5rem;
+                      font-size: 0.9rem;
+                    "
+                    >Ver detalle</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="carousel-dots"
+              aria-label="Navegación del carrusel"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+         TESTIMONIOS
+         ============================================================ -->
+      <section
+        class="testimonials-section"
+        aria-labelledby="testimonials-title"
+      >
+        <div class="container">
+          <h2 class="section-title" id="testimonials-title">
+            Lo que dicen nuestros clientes
+          </h2>
+          <div class="testimonials-grid">
+            <!-- Testimonio 1 -->
+            <article class="testimonial-card reveal reveal-fade-up">
+              <!-- REEMPLAZAR: Foto de clientes Marta y Javier, 100x100 -->
+              <img
+                src="https://placehold.co/100x100/2D6A4F/white?text=MJ"
+                alt="Foto de Marta y Javier"
+                class="testimonial-avatar"
+                loading="lazy"
+              />
+              <blockquote>
+                <p class="testimonial-text">
+                  Encontrar nuestra casa soñada fue un proceso impecable. El
+                  equipo nos guió en cada paso y la calidad de la construcción
+                  es excepcional.
+                </p>
+              </blockquote>
+              <p class="testimonial-author">Marta y Javier</p>
+              <p class="testimonial-role">
+                Compradores en Urbanización Los Pinos
+              </p>
+            </article>
+            <!-- Testimonio 2 -->
+            <article class="testimonial-card reveal reveal-fade-up">
+              <!-- REEMPLAZAR: Foto de Carlos Rodríguez, 100x100 -->
+              <img
+                src="https://placehold.co/100x100/1A4A5A/white?text=CR"
+                alt="Foto de Carlos Rodríguez"
+                class="testimonial-avatar"
+                loading="lazy"
+              />
+              <blockquote>
+                <p class="testimonial-text">
+                  La transparencia y el asesoramiento personalizado marcaron la
+                  diferencia. Recomiendo 100% esta inmobiliaria.
+                </p>
+              </blockquote>
+              <p class="testimonial-author">Carlos Rodríguez</p>
+              <p class="testimonial-role">CEO de TechSolutions</p>
+            </article>
+            <!-- Testimonio 3 -->
+            <article class="testimonial-card reveal reveal-fade-up">
+              <!-- REEMPLAZAR: Foto de Laura Gómez, 100x100 -->
+              <img
+                src="https://placehold.co/100x100/0A2E3F/D4E9D6?text=LG"
+                alt="Foto de Laura Gómez"
+                class="testimonial-avatar"
+                loading="lazy"
+              />
+              <blockquote>
+                <p class="testimonial-text">
+                  Nos enamoramos de la ubicación y del diseño. Todo el proceso
+                  fue ágil y sin sorpresas.
+                </p>
+              </blockquote>
+              <p class="testimonial-author">Laura Gómez</p>
+              <p class="testimonial-role">
+                Directora de Marketing en GreenLife
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+         POR QUÉ ELEGIRNOS
+         ============================================================ -->
+      <section
+        class="why-us-section"
+        aria-labelledby="why-us-title"
+        data-stagger
+      >
+        <div class="container">
+          <h2 class="section-title" id="why-us-title">Por qué elegirnos</h2>
+          <div class="why-us-grid">
+            <div class="why-us-item reveal reveal-fade-up">
+              <div class="why-us-icon" aria-hidden="true">🏆</div>
+              <div>
+                <h3>Experiencia</h3>
+                <p>
+                  Más de 16 años en el sector inmobiliario de alto standing nos
+                  avalan. Conocemos el mercado y sabemos identificar las mejores
+                  oportunidades.
+                </p>
+              </div>
+            </div>
+            <div class="why-us-item reveal reveal-fade-up">
+              <div class="why-us-icon" aria-hidden="true">✨</div>
+              <div>
+                <h3>Calidad</h3>
+                <p>
+                  Todas nuestras propiedades pasan exigentes controles de
+                  calidad. Solo trabajamos con promotores y constructores de
+                  primer nivel.
+                </p>
+              </div>
+            </div>
+            <div class="why-us-item reveal reveal-fade-up">
+              <div class="why-us-icon" aria-hidden="true">🤝</div>
+              <div>
+                <h3>Transparencia</h3>
+                <p>
+                  Procesos claros, sin letra pequeña. Te acompañamos desde la
+                  primera visita hasta la entrega de llaves con total
+                  honestidad.
+                </p>
+              </div>
+            </div>
+            <div class="why-us-item reveal reveal-fade-up">
+              <div class="why-us-icon" aria-hidden="true">🛡️</div>
+              <div>
+                <h3>Postventa</h3>
+                <p>
+                  Nuestra relación no termina con la compra. Ofrecemos servicio
+                  de postventa para garantizar tu plena satisfacción durante
+                  años.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+    <footer class="main-footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>LuxeHome</h3>
+            <p>C/ Serrano 123, 28001 Madrid</p>
+            <p>📞 +34 912 345 678</p>
+            <p>✉️ info@luxehome.com</p>
+          </div>
+          <div class="footer-col">
+            <h3>Enlaces</h3>
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="propiedades.html">Propiedades</a></li>
+              <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+              <li><a href="#">Aviso Legal</a></li>
+              <li><a href="#">Política de Privacidad</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Síguenos</h3>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook">f</a>
+              <a href="#" class="social-link" aria-label="Instagram">ig</a>
+              <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+              <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 LuxeHome. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
